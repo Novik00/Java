@@ -1,0 +1,9 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.referencedLibraries": [
+        "lib\\weka.jar"
+    ],
+    "java.project.outputPath": "bin"
+}

@@ -1,0 +1,15 @@
+@relation streamflix_recomendacion
+
+@attribute edad numeric
+@attribute categoria_favorita {ACCION,COMEDIA,TERROR,ROMANCE,CIENCIA_FICCION}
+@attribute tiempo_uso {bajo,medio,alto}
+@attribute premium {si,no}
+@attribute recomendacion {PELICULAS_NUEVAS,SERIES,RECOMENDACIONES_PERSONALIZAS,CATALOGO_CLASICO}
+
+@data
+25,ACCION,alto,si,PELICULAS_NUEVAS
+18,COMEDIA,medio,no,SERIES
+35,TERROR,alto,si,RECOMENDACIONES_PERSONALIZAS
+22,ROMANCE,bajo,no,CATALOGO_CLASICO
+30,CIENCIA_FICCION,alto,si,PELICULAS_NUEVAS
+16,ACCION,medio,no,SERIES
